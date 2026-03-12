@@ -1,0 +1,32 @@
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Full page layout */
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
+}
+
+/* Navbar space */
+
+.navbar{
+  width:100%;
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:1000;
+}
+
+/* Content below navbar */
+
+.app-content{
+  margin-top:70px;   /* same height as navbar */
+  padding:20px;
+  
+}
